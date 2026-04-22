@@ -1,0 +1,5 @@
+*.swp
+*.bak
+.DS_Store
+*.deb
+asterisk-custom_*.sha256
